@@ -9,6 +9,8 @@ import (
 	"time"
 )
 
+const MaxRetries = 3
+
 // PaymentRequest represents an incoming webhook payload
 type PaymentRequest struct {
 	ID        string  `json:"id"`
